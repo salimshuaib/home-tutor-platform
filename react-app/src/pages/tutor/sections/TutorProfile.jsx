@@ -79,7 +79,7 @@ export default function TutorProfile() {
     if (!profile?.profileSubmitted || !profile?.status) return (
       <div className="status-banner" style={{ background: 'linear-gradient(135deg,#E3F2FD,#BBDEFB)', border: '1px solid #64B5F6', color: '#1565C0' }}>
         <Edit size={22} />
-        <div className="banner-content"><div className="banner-title">Welcome to Delhi Private Tutors!</div><div className="banner-text">Complete your profile and upload documents to submit for review.</div></div>
+        <div className="banner-content"><div className="banner-title">Welcome to Prodigy Home Tutors!</div><div className="banner-text">Complete your profile and upload documents to submit for review.</div></div>
       </div>
     );
     if (profile?.status === 'pending') return (

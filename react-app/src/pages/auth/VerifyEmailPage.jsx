@@ -95,8 +95,8 @@ export default function VerifyEmailPage() {
     <>
       <nav>
         <Link className="nav-logo" to="/">
-          <img src="/assets/logo.png" alt="Logo" className="logo" />
-          <div className="nav-logo-text">Delhi <span>Private</span><br />Tutors</div>
+          <img src="/assets/logo.png" alt="Prodigy Home Tutors" className="logo" />
+          <div className="nav-logo-text">Prodigy <span>Home</span><br />Tutors</div>
         </Link>
       </nav>
 

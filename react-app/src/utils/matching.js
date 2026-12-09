@@ -1,5 +1,5 @@
 /**
- * Matching Engine — Delhi Private Tutors
+ * Matching Engine — Prodigy Home Tutors
  * 
  * Smart scoring algorithm that matches student tuition requests
  * with tutor profiles based on multiple weighted criteria.

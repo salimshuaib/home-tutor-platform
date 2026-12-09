@@ -68,9 +68,9 @@ export default function SelectRolePage() {
   return (
     <div className="select-role-page">
       <div className="brand-header">
-        <img src="/assets/logo.png" alt="Logo" className="logo" style={{ marginRight: 12 }} />
+        <img src="/assets/logo.png" alt="Prodigy Home Tutors" className="logo" style={{ marginRight: 12 }} />
         <div className="logo-text">
-          <h1>Delhi <span>Private</span><br />Tutors</h1>
+          <h1>Prodigy <span>Home</span><br />Tutors</h1>
         </div>
         <div style={{ flex: 1 }} />
         <button onClick={handleLogout} style={{ color: '#aaa', background: 'none', border: 'none', cursor: 'pointer', fontSize: '0.9rem' }}>Sign Out</button>

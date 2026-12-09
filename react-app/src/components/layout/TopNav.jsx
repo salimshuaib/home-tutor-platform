@@ -20,8 +20,8 @@ export default function TopNav({ onMenuClick }) {
           <Menu size={22} />
         </button>
         <Link to="/" className="topnav-logo">
-          <img src="/assets/logo.png" alt="Logo" className="logo" />
-          <div className="nav-logo-text">Delhi <span>Private</span><br />Tutors</div>
+          <img src="/assets/logo.png" alt="Prodigy Home Tutors" className="logo" />
+          <div className="nav-logo-text">Prodigy <span>Home</span><br />Tutors</div>
         </Link>
       </div>
       <div className="topnav-right">
