@@ -2,7 +2,7 @@ import { Link, useLocation } from 'react-router-dom';
 
 export default function LandingNav() {
   const { pathname } = useLocation();
-  const isTutorPage = pathname.startsWith('/tutor');
+  const isTutorPage = pathname === '/tutor';
 
   return (
     <nav>
@@ -32,6 +32,9 @@ export default function LandingNav() {
           className={`btn-nav ${isTutorPage ? 'btn-nav-fill' : 'btn-nav-outline'}`}
         >
           I Am a Tutor
+        </Link>
+        <Link to="/login" className="btn-nav btn-nav-outline">
+          Log In
         </Link>
       </div>
     </nav>

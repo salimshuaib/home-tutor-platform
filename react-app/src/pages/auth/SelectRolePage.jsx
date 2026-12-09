@@ -24,7 +24,7 @@ export default function SelectRolePage() {
       // If already has a role, redirect
       if (userDoc.exists() && userDoc.data().role) {
         const existingRole = userDoc.data().role;
-        navigate(existingRole === 'tutor' ? '/tutor' : '/student');
+        navigate(existingRole === 'tutor' ? '/tutor-dashboard' : '/student');
         return;
       }
 
@@ -51,7 +51,7 @@ export default function SelectRolePage() {
         await setDoc(userDocRef, fullData, { merge: true });
       }
 
-      navigate(role === 'tutor' ? '/tutor' : '/student');
+      navigate(role === 'tutor' ? '/tutor-dashboard' : '/student');
     } catch (err) {
       console.error("Role update error:", err);
       setError('Failed to set role. Please try again.');

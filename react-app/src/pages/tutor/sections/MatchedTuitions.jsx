@@ -61,7 +61,7 @@ export default function MatchedTuitions() {
     return (
       <>
         <div className="page-header"><h1 className="page-title">Matched <em>Tuitions</em></h1></div>
-        <div className="empty-state"><Lock size={48} style={{ color: 'var(--gold-light)', opacity: .6 }} /><h3>Access Restricted</h3><p>{gateMsg}</p><button className="btn btn-primary" onClick={() => navigate('/tutor/profile')}><UserCog size={16} /> {profile?.status === 'rejected' ? 'Update Profile' : 'View Profile'}</button></div>
+        <div className="empty-state"><Lock size={48} style={{ color: 'var(--gold-light)', opacity: .6 }} /><h3>Access Restricted</h3><p>{gateMsg}</p><button className="btn btn-primary" onClick={() => navigate('/tutor-dashboard/profile')}><UserCog size={16} /> {profile?.status === 'rejected' ? 'Update Profile' : 'View Profile'}</button></div>
       </>
     );
   }

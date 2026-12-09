@@ -107,7 +107,7 @@ export default function SignupPage() {
         } else {
           const r = normalizeRole(userDoc.data().role);
           if (!r) navigate('/select-role');
-          else navigate(r === 'tutor' ? '/tutor' : '/student');
+          else navigate(r === 'tutor' ? '/tutor-dashboard' : '/student');
         }
       }
     } catch (err) {

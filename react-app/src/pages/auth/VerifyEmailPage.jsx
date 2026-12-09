@@ -33,7 +33,7 @@ export default function VerifyEmailPage() {
     try {
       const userDoc = await getDoc(doc(db, 'users', user.uid));
       const role = userDoc.exists() ? (userDoc.data().role || 'student') : 'student';
-      navigate(role === 'tutor' ? '/tutor' : '/student');
+      navigate(role === 'tutor' ? '/tutor-dashboard' : '/student');
     } catch {
       navigate('/student');
     }

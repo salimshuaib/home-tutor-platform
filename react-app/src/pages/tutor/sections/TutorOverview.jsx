@@ -66,7 +66,7 @@ export default function TutorOverview() {
     <>
       <div className="page-header">
         <h1 className="page-title">Welcome, <em>{firstName}</em></h1>
-        <button className="btn btn-primary" onClick={() => navigate('/tutor/profile')}><UserCog size={16} /> Complete Profile</button>
+        <button className="btn btn-primary" onClick={() => navigate('/tutor-dashboard/profile')}><UserCog size={16} /> Complete Profile</button>
       </div>
 
       <div className="stats-row">
@@ -77,9 +77,9 @@ export default function TutorOverview() {
       </div>
 
       <div className="card">
-        <div className="card-header"><h3 className="card-title">Recent Matched Tuitions</h3><button className="btn btn-outline btn-sm" onClick={() => navigate('/tutor/tuitions')}>View All</button></div>
+        <div className="card-header"><h3 className="card-title">Recent Matched Tuitions</h3><button className="btn btn-outline btn-sm" onClick={() => navigate('/tutor-dashboard/tuitions')}>View All</button></div>
         {recentMatches.length === 0 ? (
-          <div className="empty-state"><div className="empty-icon">📥</div><h3>No matches yet</h3><p>Complete your profile to start receiving matched tuition leads in your area.</p><button className="btn btn-primary" onClick={() => navigate('/tutor/profile')}><UserCog size={16} /> Complete Profile</button></div>
+          <div className="empty-state"><div className="empty-icon">📥</div><h3>No matches yet</h3><p>Complete your profile to start receiving matched tuition leads in your area.</p><button className="btn btn-primary" onClick={() => navigate('/tutor-dashboard/profile')}><UserCog size={16} /> Complete Profile</button></div>
         ) : (
           <div className="lead-grid">
             {recentMatches.map(r => (

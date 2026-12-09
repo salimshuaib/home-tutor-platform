@@ -2124,8 +2124,14 @@ footer {
     padding: 24px 18px;
   }
   .btn-nav {
-    padding: 7px 12px;
-    font-size: 0.76rem;
+    padding: 6px 9px;
+    font-size: 0.72rem;
+  }
+  .nav-cta {
+    gap: 6px;
+  }
+  .nav-logo-text {
+    font-size: 0.98rem;
   }
 }
 

@@ -33,7 +33,7 @@ export default function LoginPage() {
   function redirectByRole(role) {
     const r = normalizeRole(role);
     if (r === 'admin') navigate('/admin');
-    else if (r === 'tutor') navigate('/tutor');
+    else if (r === 'tutor') navigate('/tutor-dashboard');
     else if (r === 'student') navigate('/student');
     else navigate('/select-role');
   }
@@ -178,7 +178,7 @@ export default function LoginPage() {
           {/* LEFT — Branding */}
           <div className="login-branding">
             <div className="branding-content">
-              <img src="/assets/logo.png" alt="Logo" className="logo" style={{ height: 64, marginBottom: 28 }} />
+              <img src="/assets/logo.png" alt="Prodigy Home Tutors" className="logo" style={{ height: 64, marginBottom: 28 }} />
               <h1 className="branding-heading">
                 Find the <span className="accent">Right Tutor</span>
               </h1>

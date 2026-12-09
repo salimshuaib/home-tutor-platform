@@ -24,7 +24,7 @@ export default function ProtectedRoute({ children, requiredRole }) {
 
   // If required role doesn't match
   if (requiredRole && userProfile?.role !== requiredRole) {
-    const redirectTo = userProfile?.role === 'tutor' ? '/tutor' : '/student';
+    const redirectTo = userProfile?.role === 'tutor' ? '/tutor-dashboard' : '/student';
     return <Navigate to={redirectTo} replace />;
   }
 
