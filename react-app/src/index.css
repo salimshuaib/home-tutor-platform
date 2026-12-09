@@ -58,10 +58,12 @@ nav {
 
 .nav-logo {
   display: flex; align-items: center; gap: 10px; text-decoration: none;
+  flex-shrink: 0;
 }
 .logo {
   height: 48px;
   width: auto;
+  flex-shrink: 0;
   object-fit: contain;
   background: #faf9f6;
   padding: 3px 8px;
@@ -74,11 +76,12 @@ nav {
   font-weight: 700;
   color: var(--white);
   line-height: 1.1;
+  white-space: nowrap;
 }
 .nav-logo-text span { color: var(--gold-light); }
 
 .nav-links {
-  display: flex; align-items: center; gap: 32px;
+  display: flex; align-items: center; gap: 22px;
   list-style: none;
 }
 .nav-links a {
@@ -87,6 +90,7 @@ nav {
   font-size: 0.875rem;
   font-weight: 500;
   letter-spacing: 0.02em;
+  white-space: nowrap;
   transition: color 0.2s;
 }
 .nav-links a:hover { color: var(--gold-light); }
@@ -100,7 +104,7 @@ nav {
 .nav-back:hover { color: var(--gold-light); }
 
 .nav-cta {
-  display: flex; gap: 10px;
+  display: flex; gap: 10px; flex-shrink: 0;
 }
 .btn-nav {
   padding: 8px 20px;
@@ -1611,7 +1615,9 @@ footer {
   .hiw-steps { grid-template-columns: 1fr; }
   .subject-grid { grid-template-columns: repeat(2, 1fr); }
   .footer-grid { grid-template-columns: 1fr 1fr; }
+@media (max-width: 1020px) {
   .nav-links { display: none; }
+}
 
   .topnav-menu-btn { display: flex; }
   .sidebar { transform: translateX(-100%); }
