@@ -33,9 +33,6 @@ export default function LandingNav() {
         >
           I Am a Tutor
         </Link>
-        <Link to="/login" className="btn-nav btn-nav-outline">
-          Log In
-        </Link>
       </div>
     </nav>
   );

@@ -162,6 +162,10 @@ export default function TutorInquiryPage() {
               with genuine home tuition inquiries across Delhi NCR.
             </p>
 
+            <a href="#tutor-application-form" className="btn-primary tutor-mobile-jump">
+              Fill Tutor Application Form ↓
+            </a>
+
             <div className="tutor-checklist">
               <div className="tutor-check-item">
                 <span>01</span>
@@ -187,7 +191,7 @@ export default function TutorInquiryPage() {
             </div>
           </div>
 
-          <div className="inquiry-card tutor-form-card">
+          <div className="inquiry-card tutor-form-card" id="tutor-application-form">
             <div className="inquiry-card-top">
               <div>
                 <span className="path-card-tag tag-pro">★ Tutor Application</span>
